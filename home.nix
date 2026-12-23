@@ -5,7 +5,7 @@
   home.homeDirectory = "/home/kern";
   home.stateVersion = "25.05";
   home.packages = with pkgs; [
-    silver-searcher
+    silver-searcher-ng
     uv
 	nix-search
 	python315
@@ -26,7 +26,6 @@
     _1password-gui
     _1password-cli
     file
-    silver-searcher
     p7zip-rar
     fzf
     grim
